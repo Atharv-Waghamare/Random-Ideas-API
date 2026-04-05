@@ -1,0 +1,21 @@
+{
+  "name": "randomideas",
+  "version": "1.0.0",
+  "description": "Ideas That Pop Out Randomly",
+  "license": "MIT",
+  "author": "Atharv Waghamare",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.0",
+    "express": "^5.2.1",
+    "mongoose": "^9.4.1"
+  }
+}
